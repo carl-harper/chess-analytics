@@ -1,0 +1,31 @@
+# Data collection
+requests==2.31.0
+chessdotcom==1.0.0
+chess==1.10.0          # PGN parsing
+
+# Data storage & wrangling
+pandas==2.2.0
+pyarrow==15.0.0        # parquet support
+numpy==1.26.4
+
+# Visualisation
+matplotlib==3.8.3
+seaborn==0.13.2
+plotly==5.19.0
+
+# Statistics & ML
+scipy==1.12.0
+statsmodels==0.14.1
+scikit-learn==1.4.1
+shap==0.44.1
+
+# Notebooks
+jupyter==1.0.0
+ipykernel==6.29.3
+
+# Dashboard (Phase 5 - optional)
+streamlit==1.32.0
+
+# Utilities
+tqdm==4.66.2           # progress bars for API collection
+python-dotenv==1.0.1   # environment variables
